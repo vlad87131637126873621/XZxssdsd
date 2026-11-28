@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="ARR - CreativeMode.net/mod-license"
+issueTrackerURL="https://creativemode.net"
+
+[[mods]]
+modId="blaze_skyguard_armor_mjlhao43"
+version="3.0.0"
+displayName="Blaze Skyguard Armor"
+displayURL="https://creativemode.net/mod/blaze-skyguard-armor-mjlhao43"
+logoFile="icon.png"
+authors="guy84647436637363747 using CreativeMode.net"
+description='''Take to the skies in Blaze Skyguard armor, soaring above danger while breathing underwater and shrugging off falls and blasts.'''
+
+[[dependencies.blaze_skyguard_armor_mjlhao43]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.blaze_skyguard_armor_mjlhao43]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="ARR - CreativeMode.net/mod-license"
+issueTrackerURL="https://creativemode.net"
+
+[[mods]]
+modId="blazeburst_netherblade_spfp5zma"
+version="2.0.0"
+displayName="Blazeburst Netherblade"
+displayURL="https://creativemode.net/mod/blazeburst-netherblade-spfp5zma"
+logoFile="icon.png"
+authors="guy84647436637363747 using CreativeMode.net"
+description='''Wield a mighty Netherite blade that hurls explosive fireballs with every right-click.'''
+
+[[dependencies.blazeburst_netherblade_spfp5zma]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.blazeburst_netherblade_spfp5zma]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "blaze_skyguard_armor_mjlhao43:item/blaze_skyguard_armor_mjlhao43_helmet"
+  }
+}
